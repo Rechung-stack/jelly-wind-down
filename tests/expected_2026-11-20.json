@@ -1,0 +1,817 @@
+{
+ "P&L Jan-Jun 2026": {
+  "Member payments (Stripe, net of refunds)": [
+   0,
+   213997.98,
+   213997.98
+  ],
+  "Member payments (SWCA)": [
+   0,
+   26493.95,
+   26493.95
+  ],
+  "Member payments (Mutual of Omaha)": [
+   0,
+   5235.6,
+   5235.6
+  ],
+  "Card refunds received": [
+   0,
+   2559.63,
+   2559.63
+  ],
+  "Uncategorized income (12 Mar branch deposit; source being confirmed)": [
+   5105.37,
+   0,
+   5105.37
+  ],
+  "Total revenue": [
+   5105.37,
+   248287.16,
+   253392.53
+  ],
+  "Rent - Ward Village (2026 rent; arrears at 31 Dec 2025 excluded)": [
+   0,
+   -80177.94,
+   -80177.94
+  ],
+  "Payroll": [
+   -91108.05,
+   0,
+   -91108.05
+  ],
+  "Owner/manager pay (Rechung)": [
+   -27500,
+   -8500,
+   -36000
+  ],
+  "Contractors and janitorial": [
+   0,
+   -12377.98,
+   -12377.98
+  ],
+  "Bookkeeping and professional services": [
+   0,
+   -6800,
+   -6800
+  ],
+  "Utilities - HECO": [
+   0,
+   -3795.05,
+   -3795.05
+  ],
+  "Supplies and purchases": [
+   0,
+   -3894.59,
+   -3894.59
+  ],
+  "Bank and Ramp fees": [
+   -56,
+   -356.09,
+   -412.09
+  ],
+  "Card spend (Ramp cards: software, services, other)": [
+   -14825.7,
+   -17886.7,
+   -32712.4
+  ],
+  "Total operating expenses": [
+   -133489.75,
+   -133788.35,
+   -267278.1
+  ],
+  "Other income (interest, card rewards)": [
+   6.83,
+   103.79,
+   110.62
+  ],
+  "Chinatown lease: deposit and first rent forfeited": [
+   -16867,
+   0,
+   -16867
+  ],
+  "Net result": [
+   -145244.55,
+   114602.6,
+   -30641.95
+  ]
+ },
+ "Balance sheets": {
+  "Cash and bank accounts (7 accounts)": [
+   3189.81,
+   3165.53,
+   334.69
+  ],
+  "Ward Village security deposit": [
+   72251.28,
+   72251.28,
+   0
+  ],
+  "Chinatown lease deposit and first rent (1121 Bethel St)": [
+   55897.04,
+   0,
+   0
+  ],
+  "Due from Coffee Jelly Co LLC": [
+   147777.46,
+   144777.46,
+   142577.46
+  ],
+  "Due from Jelly Studio": [
+   10210.23,
+   10210.23,
+   13222.23
+  ],
+  "Crypto investment (book value at cost)": [
+   70000,
+   70000,
+   70000
+  ],
+  "Art and other assets": [
+   1000,
+   1000,
+   1000
+  ],
+  "2019 noteholders (book balance, all notes)": [
+   781059.09,
+   781059.09,
+   781059.09
+  ],
+  "SBA EIDL loan (principal)": [
+   500000,
+   500000,
+   500000
+  ],
+  "Loan from a partner (promissory note)": [
+   150000,
+   150000,
+   150000
+  ],
+  "Coffee Jelly's SBA Express line, drawn for Jelly Works payroll": [
+   0,
+   8984.21,
+   8984.21
+  ],
+  "Specialty Capital (merchant cash advance)": [
+   0,
+   21991.57,
+   0
+  ],
+  "Ready to Fund LLC (payroll advances)": [
+   8480.69,
+   13204.16,
+   12306.24
+  ],
+  "Chase, Amex, Best Buy and Amazon cards": [
+   66258.9,
+   36661.69,
+   33468.32
+  ],
+  "Ramp cards (both companies)": [
+   1716.29,
+   2049.47,
+   749.1
+  ],
+  "First Hawaiian Bank Firstline card": [
+   103.82,
+   103.82,
+   103.82
+  ],
+  "Victoria Ward (landlord) and other trade payables": [
+   37667.87,
+   3680,
+   3680
+  ],
+  "Member security deposits, credits and deferred revenue": [
+   82994.94,
+   82994.94,
+   82994.94
+  ],
+  "Rent paid after closure, due back to a tenant (Mutual of Omaha)": [
+   0,
+   0,
+   5235.6
+  ],
+  "Hawaii general excise tax": [
+   17575.67,
+   17575.67,
+   17052.32
+  ],
+  "Due to Jelly Studio": [
+   22976.03,
+   21736.31,
+   21736.31
+  ],
+  "Due to a partner": [
+   2000,
+   2000,
+   2000
+  ],
+  "First Hawaiian Bank term loan": [
+   9344.71,
+   9344.71,
+   9344.71
+  ],
+  "Payroll Funding Company loan": [
+   7220.9,
+   7220.9,
+   7220.9
+  ],
+  "Novo (merchant cash advance)": [
+   4324.11,
+   4324.11,
+   4324.11
+  ],
+  "Total assets": [
+   360325.82,
+   301404.5,
+   227134.38
+  ],
+  "Total liabilities": [
+   1691723.02,
+   1662930.65,
+   1640259.67
+  ],
+  "Net liabilities (deficit)": [
+   -1331397.2,
+   -1361526.15,
+   -1413125.29
+  ]
+ },
+ "Wind-down cash Jul-Nov": {
+  "Ward Village security deposit refund (31 Jul)": [
+   72251.28
+  ],
+  "OurSpace payments to Jelly Works": [
+   13604.24
+  ],
+  "Member payments (Mutual of Omaha, Stripe)": [
+   9105.13
+  ],
+  "Received from Coffee Jelly": [
+   2200
+  ],
+  "Health insurance reimbursed by Rechung": [
+   640
+  ],
+  "Interest": [
+   71.84
+  ],
+  "Total received": [
+   97872.49
+  ],
+  "Specialty Capital settlement (2 wires, 31 Aug; includes 10,008.43 financing cost)": [
+   -32000
+  ],
+  "Owner/manager pay to Rechung": [
+   -27300
+  ],
+  "Payroll and Talent HR": [
+   -10415.95
+  ],
+  "Contractors": [
+   -5955.38
+  ],
+  "Office space (check 1021)": [
+   -4500
+  ],
+  "Card payments (Amex, Chase, Amazon)": [
+   -4134.37
+  ],
+  "Ready to Fund repayment": [
+   -897.92
+  ],
+  "Hawaii GET": [
+   -523.35
+  ],
+  "Legal (David Fogel P.C.)": [
+   -250
+  ],
+  "Bank and Ramp fees, supplies": [
+   -633.65
+  ],
+  "Paid on behalf of Jelly Studio (IPA Gala event; repayable by Jelly Studio)": [
+   -3012
+  ],
+  "Phone and internet (AT&T)": [
+   -729.33
+  ],
+  "Ramp card charges (software and services)": [
+   -9426.79
+  ],
+  "Total paid": [
+   -99778.74
+  ],
+  "Net change in cash": [
+   -1906.25
+  ]
+ },
+ "Cash balances": {
+  "CPB Kakaako x4573": [
+   21.66,
+   561.88,
+   18.24,
+   252.14
+  ],
+  "Ramp JWK Checking x8198": [
+   1730.8,
+   2519.38,
+   89.17,
+   89.67
+  ],
+  "Ramp Jelly Events x6104": [
+   0,
+   0.83,
+   0.83,
+   0.83
+  ],
+  "CPB Admin x9909": [
+   1408.35,
+   79.37,
+   5.2,
+   -936.8
+  ],
+  "CPB Payroll x9887": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "CPB Sandbox x9895": [
+   0,
+   0,
+   0,
+   584.56
+  ],
+  "Ramp JWL Checking x1173": [
+   29,
+   4.07,
+   221.25,
+   14.54
+  ]
+ },
+ "Summary Jan-Jun": {
+  "Asset recovery|Chinatown lease deposit refund": [
+   39030.04,
+   0,
+   39030.04
+  ],
+  "Card settlement|Ramp card payments (card spend shown separately)": [
+   -14825.7,
+   -17553.52,
+   -32379.22
+  ],
+  "Debt service|Amazon store card payments": [
+   -569.57,
+   -7033.84,
+   -7603.41
+  ],
+  "Debt service|Amex card payments": [
+   -1000,
+   -8970.31,
+   -9970.31
+  ],
+  "Debt service|Best Buy card payments": [
+   -5436.49,
+   0,
+   -5436.49
+  ],
+  "Debt service|Chase card payments": [
+   -6587,
+   0,
+   -6587
+  ],
+  "Debt service|Ready to Fund repayments": [
+   0,
+   -10704.53,
+   -10704.53
+  ],
+  "Debt service|Returned payment (reverses a failed debit)": [
+   941,
+   0,
+   941
+  ],
+  "Debt service|Specialty Capital (MCA) payments": [
+   0,
+   -11309.43,
+   -11309.43
+  ],
+  "Expense|Bank and Ramp fees": [
+   -56,
+   -356.09,
+   -412.09
+  ],
+  "Expense|Bookkeeping - Odoffin Capital": [
+   0,
+   -5000,
+   -5000
+  ],
+  "Expense|Contractor - Abax LLC": [
+   0,
+   -5500,
+   -5500
+  ],
+  "Expense|Contractor - HCM Island Contr": [
+   0,
+   -879.58,
+   -879.58
+  ],
+  "Expense|Contractor - Mar Mizunaka": [
+   0,
+   -998.4,
+   -998.4
+  ],
+  "Expense|Janitorial - Maybelle C. Baldovi": [
+   0,
+   -5000,
+   -5000
+  ],
+  "Expense|Payroll (Talent HR)": [
+   -91108.05,
+   0,
+   -91108.05
+  ],
+  "Expense|Professional coaching - MoreFit": [
+   0,
+   -1800,
+   -1800
+  ],
+  "Expense|Rent - Ward Village": [
+   0,
+   -114165.81,
+   -114165.81
+  ],
+  "Expense|Supplies and purchases": [
+   0,
+   -3894.59,
+   -3894.59
+  ],
+  "Expense|Utilities - HECO (paid via Western Union)": [
+   0,
+   -3795.05,
+   -3795.05
+  ],
+  "Financing|Ready to Fund advance received": [
+   0,
+   15000,
+   15000
+  ],
+  "Financing|Specialty Capital advance received": [
+   0,
+   33301,
+   33301
+  ],
+  "Insider|Owner/manager pay to Rechung": [
+   -27500,
+   -8500,
+   -36000
+  ],
+  "Intercompany|Intercompany transfer (JWK/JWL)": [
+   82694.34,
+   -82694.34,
+   0
+  ],
+  "Internal|Internal transfer": [
+   0,
+   0,
+   0
+  ],
+  "Other income|Card rewards": [
+   0,
+   48.45,
+   48.45
+  ],
+  "Other income|Interest income": [
+   6.83,
+   55.34,
+   62.17
+  ],
+  "Related company|Coffee Jelly (related company)": [
+   9037.01,
+   -6037.01,
+   3000
+  ],
+  "Related company|Jelly Studio (related company)": [
+   -69.9,
+   -1169.82,
+   -1239.72
+  ],
+  "Related company|Loan from Coffee Jelly (its SBA Express line)": [
+   8984.21,
+   0,
+   8984.21
+  ],
+  "Revenue|Card refunds received": [
+   0,
+   2559.63,
+   2559.63
+  ],
+  "Revenue|Member payments (Mutual of Omaha)": [
+   0,
+   5235.6,
+   5235.6
+  ],
+  "Revenue|Member payments (SWCA)": [
+   0,
+   26493.95,
+   26493.95
+  ],
+  "Revenue|Member payments (Stripe)": [
+   0,
+   214691.51,
+   214691.51
+  ],
+  "Revenue|Stripe refunds / adjustments": [
+   0,
+   -693.53,
+   -693.53
+  ],
+  "Revenue|Uncategorized income (branch deposit, source being confirmed with CPB)": [
+   5105.37,
+   0,
+   5105.37
+  ],
+  "Card spend|Books and Newspapers": [
+   5,
+   0,
+   5
+  ],
+  "Card spend|Charitable donations": [
+   272.73,
+   340.2,
+   612.93
+  ],
+  "Card spend|Clothing": [
+   0,
+   1037.46,
+   1037.46
+  ],
+  "Card spend|Electronics": [
+   0,
+   131.9,
+   131.9
+  ],
+  "Card spend|Entertainment": [
+   53,
+   0,
+   53
+  ],
+  "Card spend|Fuel and Gas": [
+   26.04,
+   0,
+   26.04
+  ],
+  "Card spend|General Merchandise": [
+   0,
+   315.57,
+   315.57
+  ],
+  "Card spend|Government Services": [
+   0,
+   6,
+   6
+  ],
+  "Card spend|Legal": [
+   199.05,
+   0,
+   199.05
+  ],
+  "Card spend|Office supplies and cleaning": [
+   0,
+   22.79,
+   22.79
+  ],
+  "Card spend|Other": [
+   26.18,
+   89.01,
+   115.19
+  ],
+  "Card spend|Parking": [
+   17.58,
+   0,
+   17.58
+  ],
+  "Card spend|Professional Services": [
+   609.3,
+   7333.64,
+   7942.94
+  ],
+  "Card spend|Restaurants": [
+   700.92,
+   862.8,
+   1563.72
+  ],
+  "Card spend|SaaS / Software": [
+   12823.53,
+   6643.73,
+   19467.26
+  ],
+  "Card spend|Shipping": [
+   0,
+   83.6,
+   83.6
+  ],
+  "Card spend|Streaming Services": [
+   80.55,
+   0,
+   80.55
+  ],
+  "Card spend|Supermarkets and Grocery Stores": [
+   11.82,
+   0,
+   11.82
+  ],
+  "Card spend|Utilities": [
+   0,
+   1020,
+   1020
+  ]
+ },
+ "Summary Jul-Nov 20": {
+  "Asset recovery|Ward Village security deposit refund": [
+   0,
+   72251.28,
+   72251.28
+  ],
+  "Card settlement|Ramp card payments (card spend shown separately)": [
+   -1990.59,
+   -8690.54,
+   -10681.13
+  ],
+  "Debt service|Amazon store card payments": [
+   -2.12,
+   0,
+   -2.12
+  ],
+  "Debt service|Amex card payments": [
+   0,
+   -3191.25,
+   -3191.25
+  ],
+  "Debt service|Chase card payments": [
+   -941,
+   0,
+   -941
+  ],
+  "Debt service|Ready to Fund repayments": [
+   0,
+   -897.92,
+   -897.92
+  ],
+  "Debt service|Returned payment (reverses a failed debit)": [
+   0,
+   1028.13,
+   1028.13
+  ],
+  "Debt service|Specialty Capital (MCA) payments": [
+   0,
+   -1028.13,
+   -1028.13
+  ],
+  "Debt service|Specialty Capital settlement (wires)": [
+   0,
+   -32000,
+   -32000
+  ],
+  "Expense|Bank and Ramp fees": [
+   -1,
+   -586,
+   -587
+  ],
+  "Expense|Contractor - Abax LLC": [
+   0,
+   -5500,
+   -5500
+  ],
+  "Expense|Contractor - Ji Eun Yang": [
+   0,
+   -455.38,
+   -455.38
+  ],
+  "Expense|Legal - David Fogel P.C.": [
+   0,
+   -250,
+   -250
+  ],
+  "Expense|Office space (check 1021)": [
+   -4500,
+   0,
+   -4500
+  ],
+  "Expense|Payroll (Talent HR)": [
+   -8079.24,
+   -2336.71,
+   -10415.95
+  ],
+  "Expense|Phone and internet - AT&T": [
+   -729.33,
+   0,
+   -729.33
+  ],
+  "Expense|Supplies and purchases": [
+   -46.65,
+   0,
+   -46.65
+  ],
+  "Insider|Health insurance reimbursed by Rechung": [
+   640,
+   0,
+   640
+  ],
+  "Insider|Owner/manager pay to Rechung": [
+   -19000,
+   -8300,
+   -27300
+  ],
+  "Intercompany|Intercompany transfer (JWK/JWL)": [
+   30444.89,
+   -30444.89,
+   0
+  ],
+  "Internal|Internal transfer": [
+   0,
+   0,
+   0
+  ],
+  "Other income|Interest income": [
+   3.18,
+   68.66,
+   71.84
+  ],
+  "Related company|Coffee Jelly (related company)": [
+   0,
+   2200,
+   2200
+  ],
+  "Related company|Paid for Jelly Studio: IPA Gala (Taylor Kondo)": [
+   -3012,
+   0,
+   -3012
+  ],
+  "Revenue|Member payments (Mutual of Omaha)": [
+   0,
+   6544.5,
+   6544.5
+  ],
+  "Revenue|Member payments (Stripe)": [
+   0,
+   2776.36,
+   2776.36
+  ],
+  "Revenue|OurSpace payments to Jelly Works": [
+   6792.72,
+   6811.52,
+   13604.24
+  ],
+  "Revenue|Stripe refunds / adjustments": [
+   0,
+   -215.73,
+   -215.73
+  ],
+  "Tax|Hawaii GET paid": [
+   0,
+   -523.35,
+   -523.35
+  ],
+  "Card spend|Education": [
+   77,
+   0,
+   77
+  ],
+  "Card spend|Government Services": [
+   0,
+   153,
+   153
+  ],
+  "Card spend|Internet and Phone": [
+   738.93,
+   0,
+   738.93
+  ],
+  "Card spend|Parking": [
+   9.99,
+   0,
+   9.99
+  ],
+  "Card spend|Professional Services": [
+   0,
+   4987.87,
+   4987.87
+  ],
+  "Card spend|SaaS / Software": [
+   1153.69,
+   1470.33,
+   2624.02
+  ],
+  "Card spend|Taxi and Rideshare": [
+   10.98,
+   0,
+   10.98
+  ],
+  "Card spend|Utilities": [
+   0,
+   825,
+   825
+  ]
+ }
+}

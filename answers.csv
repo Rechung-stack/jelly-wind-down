@@ -1,0 +1,51 @@
+date,account,description,amount,seq,category,note
+2026-01-06,CPB Kakaako x4573,WIRE TRANSFER CREDIT,3000.00,0,Internal transfer,"From Ramp x8198 on 6 Jan (Ramp shows the matching 3,000 withdrawal)"
+2026-01-07,CPB Admin x9909,CHECK WITHDRAWAL,-12.00,0,Bank and Ramp fees,CPB official check fee
+2026-01-07,CPB Payroll x9887,CHECK WITHDRAWAL,-6537.03,0,Payroll (Talent HR),"Cashier's check for Talent HR invoice dated 12/31/2025 (2025 payroll, paid Jan 2026)"
+2026-01-09,CPB Payroll x9887,CHECK WITHDRAWAL,-500.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-01-15,CPB Admin x9909,CHECK WITHDRAWAL,-12.00,0,Bank and Ramp fees,CPB official check fee
+2026-01-15,CPB Kakaako x4573,CHECK WITHDRAWAL,-3500.00,0,Owner/manager pay to Rechung,"Rechung confirms: his pay (3,500 twice a month)"
+2026-01-15,CPB Payroll x9887,CHECK WITHDRAWAL,-8884.21,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated 15th of the month (wages + health)
+2026-01-28,CPB Payroll x9887,CHECK WITHDRAWAL,-1000.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-01-29,CPB Payroll x9887,CHECK WITHDRAWAL,-6537.02,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated end of month
+2026-02-02,CPB Kakaako x4573,CHECK WITHDRAWAL,-2500.00,0,Owner/manager pay to Rechung,Branch withdrawal funded by a same-day Ramp transfer; Rechung confirms it was his pay
+2026-02-09,CPB Admin x9909,DDA ELECTRONIC CREDIT WEB TFR FR ********8774 113449012332 020926,100.00,0,,Drawn on Coffee Jelly's CPB line x8774; Jelly Works owes this to Coffee Jelly
+2026-02-17,CPB Kakaako x4573,CHECK WITHDRAWAL,-12.00,0,Bank and Ramp fees,CPB official check fee
+2026-02-17,CPB Payroll x9887,CHECK WITHDRAWAL,-8884.21,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated 15th of the month (wages + health)
+2026-02-17,CPB Payroll x9887,DDA ELECTRONIC CREDIT WEB TFR FR ********8774 142606046222 021726,8884.21,0,,Drawn on Coffee Jelly's CPB line x8774; Jelly Works owes this to Coffee Jelly
+2026-02-20,CPB Kakaako x4573,CHECK WITHDRAWAL,-1500.00,0,Owner/manager pay to Rechung,Branch withdrawal funded by a same-day Ramp transfer; Rechung confirms it was his pay
+2026-02-23,CPB Kakaako x4573,CHECK WITHDRAWAL,-1000.00,0,Owner/manager pay to Rechung,Branch withdrawal funded by a same-day Ramp transfer; Rechung confirms it was his pay
+2026-02-27,CPB Payroll x9887,CHECK WITHDRAWAL,-1000.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-03-02,CPB Payroll x9887,CHECK WITHDRAWAL,-5117.69,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated 2/27/2026
+2026-03-02,CPB Payroll x9887,CHECK WITHDRAWAL,-3000.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-03-10,CPB Payroll x9887,CHECK WITHDRAWAL,-500.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-03-11,CPB Payroll x9887,CHECK WITHDRAWAL,-1000.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-03-12,CPB Admin x9909,CUSTOMER DEPOSIT,5105.37,0,"Uncategorized income (branch deposit, source being confirmed with CPB)",Not from any Jelly account or Rechung's account; CPB asked 20 Nov 2026
+2026-03-16,CPB Payroll x9887,CHECK WITHDRAWAL,-2000.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-04-01,CPB Payroll x9887,CHECK WITHDRAWAL,-2000.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-04-03,CPB Payroll x9887,CHECK WITHDRAWAL,-6537.02,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated end of month
+2026-04-03,CPB Payroll x9887,CHECK WITHDRAWAL,-1500.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-04-09,CPB Kakaako x4573,CHECK 1110,-900.00,0,Professional coaching - MoreFit,"Check images from CPB: payee MORFIT, 900 each (1110 dated 4/8, 1111 dated 4/29); Rechung: professional coach"
+2026-04-10,CPB Kakaako x4573,WIRE TRANSFER CREDIT,33301.00,0,Specialty Capital advance received,"Funded 10 Apr 2026 under the 3 Apr 2026 Specialty agreement; settled 31 Aug 2026 for 32,000"
+2026-04-15,CPB Payroll x9887,CHECK WITHDRAWAL,-8884.21,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated 15th of the month (wages + health)
+2026-04-15,CPB Payroll x9887,CHECK WITHDRAWAL,-3500.00,0,Owner/manager pay to Rechung,"Payroll-account withdrawal; Rechung confirms it was his pay (3,500 twice a month)"
+2026-04-27,CPB Payroll x9887,CHECK WITHDRAWAL,-3500.00,0,Owner/manager pay to Rechung,"Payroll-account withdrawal; Rechung confirms it was his pay (3,500 twice a month)"
+2026-04-30,CPB Kakaako x4573,CHECK 1111,-900.00,0,Professional coaching - MoreFit,"Check images from CPB: payee MORFIT, 900 each (1110 dated 4/8, 1111 dated 4/29); Rechung: professional coach"
+2026-05-01,CPB Payroll x9887,CHECK WITHDRAWAL,-6537.02,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated end of month
+2026-05-05,CPB Admin x9909,CUSTOMER DEPOSIT,39030.04,0,Chinatown lease deposit refund,"Lease terminated 17 Apr 2026; landlord kept 16,867.00"
+2026-05-15,CPB Payroll x9887,CHECK WITHDRAWAL,-8884.21,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated 15th of the month (wages + health)
+2026-05-22,CPB Payroll x9887,CHECK WITHDRAWAL,-1000.00,0,Owner/manager pay to Rechung,Payroll-account withdrawal with no Talent HR invoice; Rechung confirms payroll-account withdrawals were his pay
+2026-06-02,CPB Payroll x9887,CHECK WITHDRAWAL,-6537.01,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated 5/29/2026
+2026-06-09,CPB Payroll x9887,CHECK WITHDRAWAL,-3500.00,0,Owner/manager pay to Rechung,"Payroll-account withdrawal; Rechung confirms it was his pay (3,500 twice a month)"
+2026-06-17,CPB Payroll x9887,CHECK WITHDRAWAL,-8884.21,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated 15th of the month (wages + health)
+2026-07-01,CPB Payroll x9887,CHECK WITHDRAWAL,-6537.02,0,Payroll (Talent HR),Cashier's check for Talent HR invoice dated end of month
+2026-07-31,Ramp JWK Checking x8198,Check deposit: Check Deposit -> Checking Account,72251.28,0,,Refund check dated 21 Jul 2026
+2026-08-25,CPB Admin x9909,CHECK 1021,-4500.00,0,Office space (check 1021),"Per the Ward deposit trace: 4,500 office space"
+2026-08-28,CPB Admin x9909,CHECK WITHDRAWAL,-3012.00,0,Paid for Jelly Studio: IPA Gala (Taylor Kondo),"CPB: official check 116001794 to Taylor Kondo for IPA GALA (incl. 12 fee); reported lost, stopped"
+2026-08-31,CPB Admin x9909,CHECK WITHDRAWAL,-3000.00,0,Paid for Jelly Studio: IPA Gala (Taylor Kondo),"CPB: reissued check 005002426 to Taylor Kondo for IPA GALA, cashed 14 Oct"
+2026-08-31,CPB Admin x9909,CUSTOMER DEPOSIT,3000.00,0,Paid for Jelly Studio: IPA Gala (Taylor Kondo),CPB: credit for the stopped check 116001794
+2026-08-31,CPB Kakaako x4573,WIRE TRANSFER DEBIT,-30000.00,0,Specialty Capital settlement (wires),"Two wires 31 Aug 2026 totalling 32,000; confirm against the signed settlement"
+2026-08-31,CPB Kakaako x4573,WIRE TRANSFER DEBIT,-2000.00,0,Specialty Capital settlement (wires),"Two wires 31 Aug 2026 totalling 32,000; confirm against the signed settlement"
+2026-09-01,CPB Admin x9909,CHECK WITHDRAWAL,-2000.00,0,Owner/manager pay to Rechung,CPB: deposited to Rechung's personal account x3076
+2026-10-23,CPB Payroll x9887,DDA ELECTRONIC CREDIT CPB TFR FR ********3076 HEALTH INS. 102326,640.00,0,Health insurance reimbursed by Rechung,
+2026-11-12,CPB Sandbox x9895,CHECK WITHDRAWAL,-729.33,0,Phone and internet - AT&T,Rechung: AT&T
