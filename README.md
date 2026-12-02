@@ -45,7 +45,7 @@ Without `JWD_DATA` only the rule tests run.
 
 ## Changes since the Nov 20 accounts
 
-- **1 Dec 2026:** the $5,105.37 Mar 12 branch deposit was a Talent HR Solutions check (#9559, 25 Feb 2026) to Jelly Works LLC, per CPB. Moved from uncategorized income to a payroll refund. Jan–Jun net result unchanged ($30,641.95 loss). Tests carry this as an explicit change from the Nov 20 figures.
+- **1 Dec 2026:** the $5,105.37 Mar 12 branch deposit was a Talent HR Solutions check (#9559, 25 Feb 2026) — the **Q1 2021 Employee Retention Credit** ($5,205.37 per Talent HR's ERC calculation, ~$100 less). Moved from uncategorized income to other income. Jan–Jun net result unchanged ($30,641.95 loss). Tests carry this as an explicit change from the Nov 20 figures. 2021 tax treatment → CPA.
 
 ## Known issues in the Nov 20 numbers (left as sent; for the CPA)
 

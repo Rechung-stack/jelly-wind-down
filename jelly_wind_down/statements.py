@@ -32,7 +32,7 @@ def pnl(L):
         return paid + C.RENT_ARREARS_2025 if paid else paid
     opex = [
         ("Rent - Ward Village (2026 rent; arrears at 31 Dec 2025 excluded)", _both(rent)),
-        ("Payroll", _both(lambda co: L.sum(s, e, category=("Payroll (Talent HR)", "Payroll refund (Talent HR)"), company=co))),
+        ("Payroll", _both(cat("Payroll (Talent HR)"))),
         ("Owner/manager pay (Rechung)", _both(cat("Owner/manager pay to Rechung"))),
         ("Contractors and janitorial", _both(lambda co: L.sum(s, e, company=co, category=(
             "Contractor - Abax LLC", "Contractor - HCM Island Contr", "Contractor - Mar Mizunaka",
@@ -52,7 +52,7 @@ def pnl(L):
     refund = _both(lambda co: L.sum(s, e, category="Chinatown lease deposit refund", company=co))
     chinatown = [(r - C.CHINATOWN_PAID) if r else D(0) for r in refund[:2]]
     chinatown.append(sum(chinatown))
-    rows.append(("Other income (interest, card rewards)", other))
+    rows.append(("Other income (interest, card rewards, 2021 ERC refund)", other))
     rows.append(("Chinatown lease: deposit and first rent forfeited", chinatown))
     tot_rev = rows[len(rev) + 1][1]
     net = [tot_rev[i] + tot_opex[i] + other[i] + chinatown[i] for i in range(3)]
@@ -77,7 +77,7 @@ def wind_down(L):
          c("Specialty Capital settlement (wires)", "Specialty Capital (MCA) payments", "Returned payment (reverses a failed debit)")
          - L.sum(s, e, category="Returned payment (reverses a failed debit)", account="CPB Admin x9909")),
         ("Owner/manager pay to Rechung", c("Owner/manager pay to Rechung")),
-        ("Payroll and Talent HR", c("Payroll (Talent HR)", "Payroll refund (Talent HR)")),
+        ("Payroll and Talent HR", c("Payroll (Talent HR)")),
         ("Contractors", c("Contractor - Abax LLC", "Contractor - Ji Eun Yang", "Contractor - HCM Island Contr",
                           "Contractor - Mar Mizunaka", "Janitorial - Maybelle C. Baldovi")),
         ("Office space (check 1021)", c("Office space (check 1021)")),
@@ -98,7 +98,7 @@ def wind_down(L):
             "Member payments (Stripe)", "Stripe refunds / adjustments", "Coffee Jelly (related company)",
             "Health insurance reimbursed by Rechung", "Interest income", "Card rewards",
             "Specialty Capital settlement (wires)", "Specialty Capital (MCA) payments", "Returned payment (reverses a failed debit)",
-            "Owner/manager pay to Rechung", "Payroll (Talent HR)", "Payroll refund (Talent HR)", "Contractor - Abax LLC", "Contractor - Ji Eun Yang",
+            "Owner/manager pay to Rechung", "Payroll (Talent HR)", "Employee Retention Credit refund (Q1 2021)", "Contractor - Abax LLC", "Contractor - Ji Eun Yang",
             "Contractor - HCM Island Contr", "Contractor - Mar Mizunaka", "Janitorial - Maybelle C. Baldovi",
             "Office space (check 1021)", "Amex card payments", "Chase card payments", "Amazon store card payments",
             "Best Buy card payments", "Ready to Fund repayments", "Hawaii GET paid", "Legal - David Fogel P.C.",
