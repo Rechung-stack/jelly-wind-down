@@ -43,6 +43,10 @@ Without `JWD_DATA` only the rule tests run.
 3. Anything in the "To confirm" tab gets an answer in `answers.csv` (with a note), or a new rule.
 4. Re-run until "To confirm" is empty. Commit `answers.csv` with the run.
 
+## Changes since the Nov 20 accounts
+
+- **1 Dec 2026:** the $5,105.37 Mar 12 branch deposit was a Talent HR Solutions check (#9559, 25 Feb 2026) to Jelly Works LLC, per CPB. Moved from uncategorized income to a payroll refund. Jan–Jun net result unchanged ($30,641.95 loss). Tests carry this as an explicit change from the Nov 20 figures.
+
 ## Known issues in the Nov 20 numbers (left as sent; for the CPA)
 
 - **Ready to Fund fees, $428.00** (Jan 2026 payoff) reduce cash but are neither expensed nor applied to the loan (`config.READY_TO_FUND_FEES_2026`). The Jan–Jun loss is likely $428 too small.

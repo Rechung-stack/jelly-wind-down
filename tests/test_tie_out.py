@@ -19,6 +19,18 @@ from jelly_wind_down.report import write_accounts
 ROOT = Path(__file__).resolve().parents[1]
 DATA = os.environ.get("JWD_DATA")
 EXPECTED = json.loads((ROOT / "tests" / "expected_2026-11-20.json").read_text())
+
+# Deliberate changes since the Nov 20 accounts, each with its reason. Everything else must still match Nov 20.
+# 1 Dec 2026: CPB confirmed the 5,105.37 branch deposit was a Talent HR check -> payroll refund, not income.
+#             Net result unchanged.
+_pnl = EXPECTED["P&L Jan-Jun 2026"]
+del _pnl["Uncategorized income (12 Mar branch deposit; source being confirmed)"]
+_pnl["Total revenue"] = [0, 248287.16, 248287.16]
+_pnl["Payroll"] = [-86002.68, 0, -86002.68]
+_pnl["Total operating expenses"] = [-128384.38, -133788.35, -262172.73]
+_s = EXPECTED["Summary Jan-Jun"]
+del _s["Revenue|Uncategorized income (branch deposit, source being confirmed with CPB)"]
+_s["Expense|Payroll refund (Talent HR)"] = [5105.37, 0, 5105.37]
 pytestmark = pytest.mark.skipif(not DATA, reason="set JWD_DATA to the Nov 20 bank exports folder")
 
 

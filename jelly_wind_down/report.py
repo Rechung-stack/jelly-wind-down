@@ -30,7 +30,7 @@ PNL_NOTES = [
     "3. Payroll is the Talent HR payroll invoices (wages, payroll taxes and health benefits). Most payroll was paid from the Jelly Works LLC account and rent and member revenue ran through Jelly Works Kakaako, so the split between the two companies reflects where cash moved, not a full cost allocation.",
     "4. No depreciation: the Ward Village improvements reached nil book value in 2025.",
     "5. The Chinatown lease (1121 Bethel Street) was terminated effective 17 April 2026; the landlord kept 16,867.00 of the 55,897.04 paid in March 2025 and refunded 39,030.04 on 5 May 2026.",
-    "6. A 5,105.37 deposit made at a CPB branch on 12 March is shown as uncategorized income. It did not come from any Jelly company account or from Rechung; the bank has been asked who paid it. The 33,301.00 wire on 10 April was Specialty Capital's advance (financing, not income).",
+    "6. A 5,105.37 deposit made at a CPB branch on 12 March was a Talent HR Solutions check (#9559, 25 Feb 2026) to Jelly Works LLC, confirmed by the bank on 1 Dec 2026. It is shown as a reduction of payroll cost, not income. (The 20 Nov version showed it as uncategorized income; the net result is unchanged.) The 33,301.00 wire on 10 April was Specialty Capital's advance (financing, not income).",
     "7. Financing: Specialty Capital and Ready to Fund advances and repayments are on the balance sheet, not here. Specialty cost 10,008.43 more than it advanced; that cost is recognised when it settled (31 Aug, wind-down period).",
     "8. Owner/manager pay is Rechung Fujihira's pay; he was not on the Talent HR payroll in 2026.",
 ]

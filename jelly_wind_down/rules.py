@@ -40,6 +40,7 @@ GROUPS = {
     "Legal - David Fogel P.C.": "Expense",
     "Office space (check 1021)": "Expense",
     "Payroll (Talent HR)": "Expense",
+    "Payroll refund (Talent HR)": "Expense",
     "Phone and internet - AT&T": "Expense",
     "Professional coaching - MoreFit": "Expense",
     "Rent - Ward Village": "Expense",
